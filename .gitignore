@@ -1,0 +1,22 @@
+# 编译产物
+jarvis
+edith
+
+# 运行时 FIFO 管道
+*.fifo
+jarvis_fifo
+jarvis_edith.fifo
+
+# 运行日志 / 状态
+edith_log.txt
+sandbox_state.txt
+
+# 旧离线备份与快照
+jarvis_backup_*.tar.gz
+project_snapshot.tar
+
+# 大模型权重（不进 git）
+models/
+qwen_collection/
+DSHA/
+llama-*.tar.gz
